@@ -1,3 +1,4 @@
+#Сохранение и загрузка рекорда очков
 import json
 from config import HIGHSCORE_PATH
 
