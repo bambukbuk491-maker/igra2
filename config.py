@@ -1,3 +1,4 @@
+#Настройки экрана, цветов, размеров и путей
 from pathlib import Path
 import pygame
 
