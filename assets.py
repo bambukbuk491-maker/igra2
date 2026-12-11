@@ -1,4 +1,3 @@
-#Загрузка картинок и очистка фона
 from collections import deque
 import pygame
 from config import (
