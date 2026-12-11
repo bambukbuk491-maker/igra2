@@ -6,7 +6,7 @@ import json
 from pathlib import Path
 from collections import deque
 
-# Инициализация
+# Инициализация.
 pygame.init()
 SCREEN_WIDTH = 800
 SCREEN_HEIGHT = 600
