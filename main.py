@@ -1,4 +1,4 @@
-#Главный игровой цикл и механики
+#Главный игровой цикл и механики.
 import math
 import random
 import sys
