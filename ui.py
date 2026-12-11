@@ -1,4 +1,4 @@
-#Интерфейс, ракеты, магазин и экран Game Over
+#Интерфейс, ракеты, магазин и экран Game Over.
 import math
 import pygame
 from config import (
